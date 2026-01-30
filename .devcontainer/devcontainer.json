@@ -1,0 +1,26 @@
+{
+    "name": "Lutervyn IDE",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+    "features": {
+        "ghcr.io/devcontainers/features/desktop-lite:1": {
+            "installVnc": true
+        }
+    },
+    "customizations": {
+        "codespaces": {
+            "openFiles": [
+                "package.json",
+                "README.md"
+            ]
+        }
+    },
+    "forwardPorts": [
+        6080,
+        5901
+    ],
+    "postCreateCommand": "npm install",
+    "remoteUser": "vscode"
+}

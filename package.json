@@ -14,6 +14,7 @@
         "format": "prettier --write .",
         "format-check": "prettier --check .",
         "lint": "eslint --ext .ts,.tsx .",
+        "build": "electron-forge package",
         "make": "electron-forge make",
         "package": "electron-forge package",
         "precommit": "pretty-quick --staged",
